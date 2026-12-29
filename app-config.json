@@ -1,0 +1,18 @@
+{
+ "siteVersionForP1": 0,
+ "marketVersionForP1": 0,
+ "rustoreVersionForP1": 0,
+ "iosVersionForP1": 0,
+ "features": {
+  "snow": {
+   "enable": true
+  },
+  "physics": {
+   "fixedFps": 0
+  },
+  "auth2": {
+   "enable": false,
+   "allowGuest": true
+  }
+ }
+}

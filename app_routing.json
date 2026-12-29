@@ -1,0 +1,11 @@
+{
+  "lines": {
+    "1": { "index": "patch_index.json" }
+  },
+  "site_line": 1,
+  "builds": {
+    "google_play": { "required": 1635 },
+    "ios":         { "required": 1163 },
+    "rustore":     { "required": 1636 }
+  }
+} 
